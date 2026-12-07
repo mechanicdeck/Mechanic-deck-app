@@ -1,4 +1,5 @@
-const CACHE_NAME = "mechanical-deck-v1";
+
+const CACHE_NAME = "mechanical-deck-v2";
 
 const APP_FILES = [
   "./",
